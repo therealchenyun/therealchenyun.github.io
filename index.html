@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chen Yun (Ruby) — VIC Lab, KAIST</title>
-<meta name="description" content="Chen Yun (Ruby) — Ph.D. student at KAIST (VIC Lab). Image editing, controllable generative models, and skeleton representation learning.">
+<meta name="description" content="Chen Yun (Ruby) — Ph.D. student at KAIST (VIC Lab). Skeleton representation learning and motion generation; also image editing and controllable generative models.">
 <meta property="og:title" content="Chen Yun (Ruby)">
 <meta property="og:description" content="Ph.D. Student, Video and Image Computing Lab (VIC Lab), KAIST">
 <meta property="og:type" content="website">
@@ -114,9 +114,8 @@
   .line > li::before{
     content:"";position:absolute;left:calc(-1.35rem - 5px);top:.55rem;
     width:9px;height:9px;border-radius:50%;
-    background:var(--paper);border:1.5px solid var(--accent);
+    background:var(--accent);border:1.5px solid var(--accent);
   }
-  .line > li:last-child::before{background:var(--accent)}
   .line .step{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .6rem}
   .line .step + .step{margin-top:.22rem}
   .line .name{font-family:var(--serif);font-weight:600;font-size:1rem;line-height:1.35;color:var(--ink)}
@@ -283,10 +282,10 @@
       and my B.S. from Southeast University (Nanjing, China).
     </p>
     <p>
-      My research interests include <span class="kw">image editing</span> and
-      <span class="kw">controllable generative models</span>, as well as
-      <span class="kw">skeleton representation learning</span> and
-      <span class="kw">motion generation</span>.
+      My research focuses on <span class="kw">skeleton representation learning</span> and
+      <span class="kw">motion generation</span>. I also work on
+      <span class="kw">image editing</span> and
+      <span class="kw">controllable generative models</span>.
     </p>
   </section>
 
@@ -297,16 +296,16 @@
         <h3>Skeleton &amp; Motion</h3>
         <ol class="line">
         <li>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/SLiM_site/">SLiM</a><span class="when">NeurIPS 2026</span><span class="what">Compact-token masked feature prediction for skeleton representations</span></div>
-        </li>
-        <li>
-          <div class="step"><span class="name">FJ-Tok</span><span class="when">AAAI 2027</span><span class="what">Controlled study of motion tokenizers and a feature-grouped joint-time tokenizer</span></div>
-        </li>
-        <li>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/SOfA_site/">SOfA</a><span class="when">arXiv 2026</span><span class="what">Cross-sensor skeleton foundation model</span></div>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/MotionMaestro_site/">MotionMaestro</a><span class="when">arXiv 2026</span><span class="what">Masked tokenization for unified motion generation</span></div>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/RawMo_site/">RawMo</a><span class="when">arXiv 2026</span><span class="what">Latent-free diffusion for text-to-motion and exact conditioning</span></div>
           <div class="step"><a class="name" href="https://kaist-viclab.github.io/MoSk_site/">MoSk</a><span class="when">arXiv 2026</span><span class="what">Unified motion-skeleton foundation model for understanding and generation</span></div>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/RawMo_site/">RawMo</a><span class="when">arXiv 2026</span><span class="what">Latent-free diffusion for text-to-motion and exact conditioning</span></div>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/MotionMaestro_site/">MotionMaestro</a><span class="when">arXiv 2026</span><span class="what">Masked tokenization for unified motion generation</span></div>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/SOfA_site/">SOfA</a><span class="when">arXiv 2026</span><span class="what">Cross-sensor skeleton foundation model</span></div>
+        </li>
+        <li>
+          <div class="step"><span class="name">What Makes a Good Motion Tokenizer?</span><span class="when">AAAI 2027</span><span class="what">Controlled study of motion tokenizers; proposes FJ-Tok, a feature-grouped joint-time tokenizer</span></div>
+        </li>
+        <li>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/SLiM_site/">SLiM</a><span class="when">NeurIPS 2026</span><span class="what">Compact-token masked feature prediction for skeleton representations</span></div>
         </li>
         </ol>
       </div>
@@ -314,10 +313,10 @@
         <h3>Controllable Generation &amp; Editing</h3>
         <ol class="line">
         <li>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/omnitext-site/">OmniText</a><span class="when">ICLR 2026</span><span class="what">Training-free generalist for controllable text-image manipulation</span></div>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/motiongrounder-site/">MotionGrounder</a><span class="when">NeurIPS 2026</span><span class="what">Grounded multi-object motion transfer with a diffusion transformer</span></div>
         </li>
         <li>
-          <div class="step"><a class="name" href="https://kaist-viclab.github.io/motiongrounder-site/">MotionGrounder</a><span class="when">NeurIPS 2026</span><span class="what">Grounded multi-object motion transfer with a diffusion transformer</span></div>
+          <div class="step"><a class="name" href="https://kaist-viclab.github.io/omnitext-site/">OmniText</a><span class="when">ICLR 2026</span><span class="what">Training-free generalist for controllable text-image manipulation</span></div>
         </li>
         </ol>
       </div>
@@ -327,8 +326,9 @@
   <section id="news">
     <div class="sec-head"><h2>News</h2></div>
     <ul class="news">
-      <li><time>2026.11</time><span>My first first-author paper at a top-tier conference (<b>FJ-Tok</b>) accepted to <b>AAAI 2027</b>.</span></li>
-      <li><time>2026.09</time><span>Project page for <b>MotionMaestro</b> is live: <a href="https://kaist-viclab.github.io/MotionMaestro_site/"><span class="nw">kaist-viclab.github.io/</span><wbr>MotionMaestro_site</a>.</span></li>
+      <li><time>2026.11</time><span>Our paper <b>What Makes a Good Motion Tokenizer?</b> accepted to <b>AAAI 2027</b> &mdash; my first first-author paper at a top-tier conference.</span></li>
+      <li><time>2026.11</time><span>Released two first-author preprints, <a href="https://kaist-viclab.github.io/RawMo_site/"><b>RawMo</b></a> and <a href="https://kaist-viclab.github.io/MoSk_site/"><b>MoSk</b></a>, on arXiv with project pages.</span></li>
+      <li><time>2026.09</time><span>Released <a href="https://kaist-viclab.github.io/MotionMaestro_site/"><b>MotionMaestro</b></a> on arXiv, with a project page.</span></li>
       <li><time>2026.09</time><span>Two papers (<b>SLiM</b>, <b>MotionGrounder</b>) accepted to <b>NeurIPS 2026</b>.</span></li>
       <li><time>2026.01</time><span><b>OmniText</b> accepted to <b>ICLR 2026</b>.</span></li>
       <li><time>2024.03</time><span>Started my Ph.D. at the <b>VIC Lab</b>, KAIST.</span></li>
