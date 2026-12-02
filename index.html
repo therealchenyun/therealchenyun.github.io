@@ -100,7 +100,7 @@
     margin:1.7rem 0 .9rem;
   }
   p + p{margin-top:.8rem}
-  .about p{max-width:38rem}
+  .about p{max-width:38rem;text-align:justify}
   .about .kw{color:var(--ink);font-weight:500}
   .about p,.news li > span,.pub .title,.pub .authors,.pub .note,.rows .sub{text-wrap:pretty}
   .nw{white-space:nowrap}
@@ -114,8 +114,9 @@
   .line > li::before{
     content:"";position:absolute;left:calc(-1.35rem - 5px);top:.55rem;
     width:9px;height:9px;border-radius:50%;
-    background:var(--accent);border:1.5px solid var(--accent);
+    background:var(--paper);border:1.5px solid var(--accent);
   }
+  .line > li:first-child::before{background:var(--accent)}
   .line .step{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .6rem}
   .line .step + .step{margin-top:.22rem}
   .line .name{font-family:var(--serif);font-weight:600;font-size:1rem;line-height:1.35;color:var(--ink)}
@@ -209,6 +210,7 @@
   }
 
   @media (max-width:640px){
+    .about p{text-align:left}
     header.wrap{padding-top:3rem;padding-bottom:1.8rem}
     .id{gap:1.1rem}
     .portrait{width:84px;height:112px}
@@ -326,11 +328,11 @@
   <section id="news">
     <div class="sec-head"><h2>News</h2></div>
     <ul class="news">
-      <li><time>2026.11</time><span>Our paper <b>What Makes a Good Motion Tokenizer?</b> accepted to <b>AAAI 2027</b> &mdash; my first first-author paper at a top-tier conference.</span></li>
+      <li><time>2026.11</time><span>Our paper <i>What Makes a Good Motion Tokenizer for 3D Human Motion Generation?</i> accepted to <b>AAAI 2027</b>! My first first-author paper at a top-tier conference.</span></li>
       <li><time>2026.11</time><span>Released two first-author preprints, <a href="https://kaist-viclab.github.io/RawMo_site/"><b>RawMo</b></a> and <a href="https://kaist-viclab.github.io/MoSk_site/"><b>MoSk</b></a>, on arXiv with project pages.</span></li>
       <li><time>2026.09</time><span>Released <a href="https://kaist-viclab.github.io/MotionMaestro_site/"><b>MotionMaestro</b></a> on arXiv, with a project page.</span></li>
-      <li><time>2026.09</time><span>Two papers (<b>SLiM</b>, <b>MotionGrounder</b>) accepted to <b>NeurIPS 2026</b>.</span></li>
-      <li><time>2026.01</time><span><b>OmniText</b> accepted to <b>ICLR 2026</b>.</span></li>
+      <li><time>2026.09</time><span>Two papers (<b>SLiM</b>, <b>MotionGrounder</b>) accepted to <b>NeurIPS 2026</b>!</span></li>
+      <li><time>2026.01</time><span><b>OmniText</b> accepted to <b>ICLR 2026</b>!</span></li>
       <li><time>2024.03</time><span>Started my Ph.D. at the <b>VIC Lab</b>, KAIST.</span></li>
     </ul>
   </section>
